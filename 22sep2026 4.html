@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/action_page.php" method="get">
+        <label for="fname">First Name:</label>
+        <input type="text" id="fname"  maxlength="10" required name="Box1">
+        <br>
+        <br>
+
+        <label for="lname"> Last Name</label>
+        <input type="text" id="lname" name="lastname" required name="Box2" readonly>
+    </form> 
+    <label for="password" >Password:</label>
+    <input type="password" id="password" name="password" required>
+    <br><br>
+    <form>
+        Description <br>
+        <textarea rows = "5" cols = "50" name="description" required>
+            Enter description here...
+        </textarea>
+        <br>
+        <br>
+        <input type="button" value="OK">
+        <br>
+        <br>
+        <input type="checkbox" name="C++" value="On"> C++
+        <br>
+        <input type="checkbox" name="C#" value="On"> C#
+        <br>
+        <input type="checkbox" name="JAVA" value="On"> JAVA
+        <br>
+        <input type="image" name="imagebutton" src="4.jpeg" height="100" width="100"/>
+        <br>
+        <input type="date" name="date" required>
+        <input type="time" name="time" required>
+        <br>
+        <input type="range" value="90">
+        <br>
+        <input type="submit" value="Submit">
+        <br>
+        <input type="reset" value="Reset">
+
+    </form>
+</body>
+</html>

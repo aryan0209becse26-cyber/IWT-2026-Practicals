@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .div1{
+            width: 100px;
+            height: 100px;  
+            background-color: yellow;
+            border: 2px solid green;
+            animation-name: animation1;
+            animation-duration: 5s;
+            animation-delay: 2s;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+            animation-fill-mode: forwards;
+            
+            
+
+            /* animation: animation2 5s ease-in 2s infinite reverse; */
+           }
+        @keyframes animation1{
+            from {background-color: blue;
+            transform: translatex(0px);}
+
+            to {background-color: red;
+            transform: translatex(400px);}
+            
+        }  
+        @keyframes animation2{
+            0% {background-color: blue;
+                position: relative;
+                top:0px;
+                left:0px;
+            }
+            
+            25% {background-color: red;
+                position: relative;
+                top:0px;
+                left:400px;
+            }
+
+            50% {background-color: yellow;
+                position: relative;
+                top:400px;
+                left:400px;
+            }
+
+            75% {background-color: green;
+                position: relative;
+                top:400px;
+                left:0px;
+            }
+            100%{background-color: blue;
+                position: relative;
+                top:0px;
+                left:0px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="div1"></div>
+</body>
+</html>
