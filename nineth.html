@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+    <style>
+        body { font-family: Arial; background: #f5f5f5; }
+        .login { width: 400px; margin: 80px auto; background: white; padding: 30px; }
+        h1 { text-align: center; color: #a34b3d; }
+        label { display: block; margin-top: 15px; }
+        input, select { width: 100%; padding: 12px; margin-top: 5px; box-sizing: border-box; }
+        .row { display: flex; gap: 20px; }
+        .row div { width: 50%; }
+        button { width: 100%; padding: 15px; margin-top: 20px; background: #d94b32; color: white; border: none; font-size: 18px; }
+        a { color: #a34b3d; }
+    </style>
+</head>
+<body>
+
+<div class="login">
+    <h1>LOG IN</h1>
+
+    <label>USERNAME</label>
+    <input type="text">
+
+    <label>PASSWORD</label>
+    <input type="password">
+
+    <div class="row">
+        <div>
+            <label>INSTITUTE</label>
+            <select>
+                <option>CSCA</option>
+            </select>
+        </div>
+
+        <div>
+            <label>SESSION</label>
+            <select>
+                <option>2026-27</option>
+            </select>
+        </div>
+    </div>
+
+    <button>LOGIN</button>
+
+    <p><a href="#">FORGOT PASSWORD</a></p>
+</div>
+
+</body>
+</html>
